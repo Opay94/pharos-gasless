@@ -1,0 +1,24 @@
+{
+  "name": "pharos-gasless-guard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Preflight Guard / Monitor for the Pharos Gasless sponsorship system (Atlantic Testnet)",
+  "type": "module",
+  "bin": {
+    "guard": "./src/index.ts"
+  },
+  "scripts": {
+    "check": "tsx src/index.ts check",
+    "monitor": "tsx src/index.ts monitor",
+    "dry-run": "tsx src/index.ts dry-run",
+    "hash": "tsx src/index.ts hash"
+  },
+  "dependencies": {
+    "viem": "^2.30.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

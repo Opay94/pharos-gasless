@@ -1,0 +1,10 @@
+{
+  "name": "pharos-gasless-scripts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Deploy / relay / proof scripts for the Pharos Gasless sponsorship system (Atlantic Testnet)",
+  "dependencies": {
+    "viem": "^2.30.0"
+  }
+}

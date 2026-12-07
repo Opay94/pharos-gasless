@@ -1,0 +1,15 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+test = "test"
+script = "script"
+solc = "0.8.26"
+optimizer = true
+optimizer_runs = 200
+evm_version = "cancun"
+# Deploy scripts write the deployment manifest to ../deployments/*.json.
+fs_permissions = [{ access = "read-write", path = "../deployments" }]
+
+[rpc_endpoints]
+atlantic = "https://atlantic.dplabs-internal.com"

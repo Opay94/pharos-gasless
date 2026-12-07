@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pharos Gasless — Minimal Demo (Atlantic Testnet)</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+    code, input { font-family: ui-monospace, monospace; }
+    input { width: 100%; padding: .4rem; margin: .2rem 0 .8rem; }
+    button { padding: .6rem 1rem; margin: .2rem .4rem .2rem 0; cursor: pointer; }
+    .card { border: 1px solid #ccc; border-radius: 8px; padding: 1rem; margin: 1rem 0; }
+    .ok { color: #0a7d2c; } .bad { color: #b00020; }
+    #log { white-space: pre-wrap; background: #f6f6f6; padding: .8rem; border-radius: 6px; max-height: 300px; overflow: auto; }
+    small { color: #555; }
+  </style>
+  <script type="importmap">
+    { "imports": { "viem": "https://esm.sh/viem@2.58.10" } }
+  </script>
+</head>
+<body>
+  <h1>Pharos Gasless — Minimal Demo</h1>
+  <p>Atlantic Testnet (chain 688689). Activate once, then post to the board with a
+  <b>0&nbsp;PHRS</b> smart account — gas is sponsored by <code>QuotaPaymaster</code>
+  under the user's on-chain quota.</p>
+
+  <div class="card">
+    <h2>1. Connect</h2>
+    <button id="connect">Connect wallet</button>
+    <p>EOA (owner): <code id="eoa">—</code></p>
+    <p>Smart account: <code id="account">—</code> <small>(counterfactual SimpleAccount)</small></p>
+    <p>EOA balance: <code id="eoaBal">—</code> · Account balance: <code id="acctBal">—</code></p>
+    <p>Quota: <code id="quota">—</code></p>
+  </div>
+
+  <div class="card">
+    <h2>2. Activate (gasless)</h2>
+    <p>One sponsored activation UserOp. No PHRS needed in the account.</p>
+    <button id="activate" disabled>Activate (sponsored)</button>
+    <p id="activateStatus"></p>
+  </div>
+
+  <div class="card">
+    <h2>3. Post to GaslessBoard (gasless)</h2>
+    <input id="message" placeholder="Message for the board" value="hello from a 0-PHRS account" />
+    <button id="post" disabled>Post (sponsored)</button>
+    <p>Board posts: <code id="boardCount">—</code></p>
+  </div>
+
+  <div class="card">
+    <h2>Bundler / relayer</h2>
+    <p><small>No public bundler exists for Atlantic yet. Point this at your
+    self-hosted bundler (see <code>docs/bundler.md</code>), or leave empty and use
+    “Copy signed UserOp” + <code>scripts/relay-userop.mjs</code> (direct
+    <code>handleOps</code> relayer fallback).</small></p>
+    <input id="bundlerUrl" placeholder="https://your-bundler.example/rpc (optional)" />
+    <button id="copyOp" disabled>Copy last signed UserOp JSON</button>
+  </div>
+
+  <h2>Log</h2>
+  <div id="log"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

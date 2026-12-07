@@ -1,0 +1,11 @@
+node_modules/
+contracts/lib/
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+cli/node_modules/
+cli/dist/
+app/node_modules/
+hidden_files/
+.env
+*.log

@@ -1,0 +1,120 @@
+{
+  "network": "Pharos Atlantic Testnet",
+  "chainId": 688689,
+  "steps": [
+    {
+      "name": "paymaster deposit top-up (pre-activation)",
+      "tx": "0x646111b444f58818f7f63811f571b1e0b8c2766b28e66e86b3a0f8f3dfac3e15",
+      "topUp": "0.00214 PHRS",
+      "deposit": "0.004 PHRS",
+      "explorer": "https://atlantic.pharosscan.xyz/tx/0x646111b444f58818f7f63811f571b1e0b8c2766b28e66e86b3a0f8f3dfac3e15"
+    },
+    {
+      "name": "quota set",
+      "tx": "0x4084958d69cbd6e6552bc59d7fb740dd4b3af113f7d4cf01d5739b550cb3c30f",
+      "totalBudget": "0.003276 PHRS",
+      "maxCostPerOp": "0.00156 PHRS",
+      "explorer": "https://atlantic.pharosscan.xyz/tx/0x4084958d69cbd6e6552bc59d7fb740dd4b3af113f7d4cf01d5739b550cb3c30f"
+    },
+    {
+      "name": "sponsored activation",
+      "tx": "0xfe32ac4eff2c4971209bbf2165111889795ce513c4adea4bd644387b98278a85",
+      "activated": "true",
+      "accountBalance": "0 PHRS",
+      "explorer": "https://atlantic.pharosscan.xyz/tx/0xfe32ac4eff2c4971209bbf2165111889795ce513c4adea4bd644387b98278a85"
+    },
+    {
+      "name": "sponsored post #1",
+      "tx": "0x1b82093da191eff7a30934c4b7dba316ba3b3d4045a5fe15b97413b161817915",
+      "spent": "0.0002378464 PHRS",
+      "remaining": "0.0030381536 PHRS",
+      "explorer": "https://atlantic.pharosscan.xyz/tx/0x1b82093da191eff7a30934c4b7dba316ba3b3d4045a5fe15b97413b161817915"
+    },
+    {
+      "name": "sponsored post #2",
+      "tx": "0x77e25e4dcb2191ce8f598bd5f449a64e1bb198b90e450b09af553e0a2231f8b2",
+      "spent": "0.0004756928 PHRS",
+      "remaining": "0.0028003072 PHRS",
+      "explorer": "https://atlantic.pharosscan.xyz/tx/0x77e25e4dcb2191ce8f598bd5f449a64e1bb198b90e450b09af553e0a2231f8b2"
+    },
+    {
+      "name": "sponsored post #3",
+      "tx": "0x7977e65c5e696cb05a8a22bb918a7321b825ac9fc59f94518ebe318658966426",
+      "spent": "0.0007135392 PHRS",
+      "remaining": "0.0025624608 PHRS",
+      "explorer": "https://atlantic.pharosscan.xyz/tx/0x7977e65c5e696cb05a8a22bb918a7321b825ac9fc59f94518ebe318658966426"
+    },
+    {
+      "name": "sponsored post #4",
+      "tx": "0xdba30d25b88004e40ad41ca23668ac614a18825c58596d0e5aaee6c96f645a1e",
+      "spent": "0.0009513856 PHRS",
+      "remaining": "0.0023246144 PHRS",
+      "explorer": "https://atlantic.pharosscan.xyz/tx/0xdba30d25b88004e40ad41ca23668ac614a18825c58596d0e5aaee6c96f645a1e"
+    },
+    {
+      "name": "sponsored post #5",
+      "tx": "0x4b68061a33951da92ed6ca442e7e98b3b73a8d0f03319f3379edad4f76dfb23f",
+      "spent": "0.001189232 PHRS",
+      "remaining": "0.002086768 PHRS",
+      "explorer": "https://atlantic.pharosscan.xyz/tx/0x4b68061a33951da92ed6ca442e7e98b3b73a8d0f03319f3379edad4f76dfb23f"
+    },
+    {
+      "name": "sponsored post #6",
+      "tx": "0xfede0347462ada6e10b3fced32959081cc4730313d06e32f3c2c34e93ef5f161",
+      "spent": "0.0014270784 PHRS",
+      "remaining": "0.0018489216 PHRS",
+      "explorer": "https://atlantic.pharosscan.xyz/tx/0xfede0347462ada6e10b3fced32959081cc4730313d06e32f3c2c34e93ef5f161"
+    },
+    {
+      "name": "sponsored post #7",
+      "tx": "0x81312490a3807f2b6a9320f1dfb573c068d73cf0e941c5ae94e51f00c316d0b8",
+      "spent": "0.0016649248 PHRS",
+      "remaining": "0.0016110752 PHRS",
+      "explorer": "https://atlantic.pharosscan.xyz/tx/0x81312490a3807f2b6a9320f1dfb573c068d73cf0e941c5ae94e51f00c316d0b8"
+    },
+    {
+      "name": "sponsored post #8",
+      "tx": "0x401fc70a19bf9b010575006f44f8739fcfc13df62b3fd97676d7848dece81313",
+      "spent": "0.0019027712 PHRS",
+      "remaining": "0.0013732288 PHRS",
+      "explorer": "https://atlantic.pharosscan.xyz/tx/0x401fc70a19bf9b010575006f44f8739fcfc13df62b3fd97676d7848dece81313"
+    },
+    {
+      "name": "paymaster deposit top-up",
+      "tx": "0x7fe1afeb4b574f0419d05240f2f8c7bb2785079c374e7c5962a030244e1f1392",
+      "topUp": "0.0004739861 PHRS",
+      "deposit": "0.00186 PHRS",
+      "explorer": "https://atlantic.pharosscan.xyz/tx/0x7fe1afeb4b574f0419d05240f2f8c7bb2785079c374e7c5962a030244e1f1392"
+    },
+    {
+      "name": "quota rejection",
+      "rejected": "true",
+      "attemptedTx": "0x16ac6d2144e8bb0210134b86f44a6a521c2394a2ff654b72e5c85fa75eca6895",
+      "boardPosts": "16",
+      "finalSpent": "0.0019027712 PHRS",
+      "finalRemaining": "0.0013732288 PHRS"
+    }
+  ],
+  "summary": {
+    "account": "0x7Ba55ee301b1854685AC9751d942a62058a7e0a7",
+    "demoOwner": "0xA8B6cD439F227Ca3f7F1B9d126Ccea23C193D8BA",
+    "posts": 8,
+    "rejected": true,
+    "finalSpentPHRS": "0.0019027712",
+    "finalRemainingPHRS": "0.0013732288",
+    "boardPosts": 16,
+    "contracts": {
+      "chainId": 688689,
+      "entryPoint": "0x0000000071727De22E5E9d8BAf0edAc6f37da032",
+      "gaslessBoard": "0xe152fBD88A64C63076CdBeb05030Aa11bD0Bb1ef",
+      "network": "Pharos Atlantic Testnet",
+      "paymasterDepositWei": 4000000000000000,
+      "perOpCapWei": 7800000000000000,
+      "quotaPaymaster": "0xEA32344412b4336Fc28Fa8a48012388630EA5324",
+      "simpleAccountFactory": "0x9DAeaDbb3745097AD8Dfa3DD80650d795751e7B0",
+      "sponsorshipPolicy": "0x7f819A92f4440FB03Eb637004F55D4D9c6841149",
+      "totalBudgetWei": 3276000000000000,
+      "windowSeconds": 0
+    }
+  }
+}

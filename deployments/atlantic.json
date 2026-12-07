@@ -1,0 +1,13 @@
+{
+  "chainId": 688689,
+  "entryPoint": "0x0000000071727De22E5E9d8BAf0edAc6f37da032",
+  "gaslessBoard": "0xe152fBD88A64C63076CdBeb05030Aa11bD0Bb1ef",
+  "network": "Pharos Atlantic Testnet",
+  "paymasterDepositWei": 4000000000000000,
+  "perOpCapWei": 7800000000000000,
+  "quotaPaymaster": "0xEA32344412b4336Fc28Fa8a48012388630EA5324",
+  "simpleAccountFactory": "0x9DAeaDbb3745097AD8Dfa3DD80650d795751e7B0",
+  "sponsorshipPolicy": "0x7f819A92f4440FB03Eb637004F55D4D9c6841149",
+  "totalBudgetWei": 3276000000000000,
+  "windowSeconds": 0
+}

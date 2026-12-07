@@ -1,0 +1,1 @@
+{"dependencies":{"viem":"^2.30.0"},"description":"Minimal Gasless App for the Pharos Gasless sponsorship system — script-driven demo (demo.mjs) plus a static web page (index.html)","name":"pharos-gasless-app","private":true,"scripts":{"demo":"node demo.mjs"},"type":"module","version":"0.1.0"}
